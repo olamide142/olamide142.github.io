@@ -1,0 +1,13 @@
+title: Victor O. Olowofeso
+description: Notes on computer architecture, decision-making under uncertainty, and research.
+url: https://olamide142.github.io
+markdown: kramdown
+permalink: /blog/:title/
+timezone: Africa/Lagos
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

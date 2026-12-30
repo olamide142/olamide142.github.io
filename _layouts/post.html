@@ -1,0 +1,9 @@
+---
+layout: blog
+---
+<article class="post">
+  <a class="back" href="{{ '/blog/' | relative_url }}">← All writing</a>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.tags and page.tags.size > 0 %} · {{ page.tags | join: ", " | escape }}{% endif %}</p>
+  <div class="post-content">{{ content }}</div>
+</article>
