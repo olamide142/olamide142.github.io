@@ -1,8 +1,4 @@
-# Why I Am Pursuing a PhD in Advanced Computing
-
 *Victor O. Olowofeso \| PhD Research Journal \| Article 001*
-
-*December 31, 2026*
 
 There is a difference between knowing how to build a system and understanding the principles that determine how that system should behave.
 
